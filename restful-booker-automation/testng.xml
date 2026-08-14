@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE suite SYSTEM "http://testng.org/testng-1.0.dtd">
+<suite name="Restful Booker API Test Suite" verbose="2" parallel="none">
+
+    <listeners>
+        <listener class-name="io.qameta.allure.testng.AllureTestNg"/>
+        <listener class-name="listeners.ExtentReportListener"/>
+    </listeners>
+
+    <test name="Authentication Tests">
+        <classes>
+            <class name="tests.AuthenticationTest"/>
+        </classes>
+    </test>
+
+    <test name="Create Booking Tests">
+        <classes>
+            <class name="tests.CreateBookingTest"/>
+        </classes>
+    </test>
+
+    <test name="Get Booking Tests">
+        <classes>
+            <class name="tests.GetBookingTest"/>
+        </classes>
+    </test>
+
+    <test name="Update Booking Tests">
+        <classes>
+            <class name="tests.UpdateBookingTest"/>
+        </classes>
+    </test>
+
+    <test name="Delete Booking Tests">
+        <classes>
+            <class name="tests.DeleteBookingTest"/>
+        </classes>
+    </test>
+
+    <test name="Negative Booking Tests">
+        <classes>
+            <class name="tests.NegativeBookingTest"/>
+        </classes>
+    </test>
+
+    <test name="Data-Driven and Schema Validation Tests">
+        <classes>
+            <class name="tests.DataDrivenBookingTest"/>
+        </classes>
+    </test>
+
+</suite>

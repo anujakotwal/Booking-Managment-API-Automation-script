@@ -1,0 +1,17 @@
+.idea/
+*.iml
+*.iws
+*.ipr
+.DS_Store
+target/
+*.class
+*.war
+*.ear
+logs/
+*.log
+allure-results/
+allure-report/
+
+# Keep Maven Wrapper scripts (mvnw, mvnw.cmd, .mvn/wrapper/maven-wrapper.properties)
+# Ignore only the downloaded wrapper jar (not needed — downloaded on first run)
+.mvn/wrapper/maven-wrapper.jar
